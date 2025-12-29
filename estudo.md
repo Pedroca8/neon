@@ -61,6 +61,8 @@ Este tipo de projeto é ideal para:
 
 ---
 
+https://pedroca8.github.io/neon/
+
 📌 **Palavras-chave SEO**:  
 `desenvolvimento web`, `landing page profissional`, `sites para empresas`, `frontend developer`, `HTML CSS JavaScript`, `UX UI`, `criação de sites`, `desenvolvedor web`
 
